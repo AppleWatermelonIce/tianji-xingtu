@@ -548,7 +548,7 @@ const SUGGEST = [
 ["珍珠丸子","湖北","糯米裹肉丸蒸制，年节常见","猪肉|米饭|蒸菜","猪肉馅、糯米、马蹄、姜葱、生抽"],
 ];
 
-const ALLOWED_NET_IPS=new Set(["183.15.4.20"]);
+const ALLOWED_NET_IPS=new Set(["183.15.4.20","211.75.210.55","211.72.214.19"]);
 let canEdit=(location.protocol==="file:"||location.hostname==="localhost"||location.hostname==="127.0.0.1");
 function applyEditLock(){document.body.classList.toggle("edit-locked",!canEdit)}
 async function resolvePublicIP(){
